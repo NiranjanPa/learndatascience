@@ -1,0 +1,12 @@
+prefix=e:/Niranjan/DataScience/Python/venv/Library
+exec_prefix=e:/Niranjan/DataScience/Python/venv/Library
+libdir=e:/Niranjan/DataScience/Python/venv/Library/lib
+includedir=e:/Niranjan/DataScience/Python/venv/Library/include
+
+Name: libzmq
+Description: 0MQ c++ library
+Version: 4.3.5
+Libs: -L${libdir} -lzmq
+Libs.private: 
+Requires.private: 
+Cflags: -I${includedir} 
